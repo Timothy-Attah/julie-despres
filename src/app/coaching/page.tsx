@@ -191,7 +191,7 @@ export default function CoachingPage() {
       </section>
 
       {/* Who it's for */}
-      <section className="section-padding">
+      {/* <section className="section-padding">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div
@@ -208,6 +208,78 @@ export default function CoachingPage() {
                 sizes="(max-width: 768px) 100vw, 45vw"
                 priority
               />
+            </motion.div>
+
+            <motion.div
+              variants={stagger}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+            >
+              <motion.h2
+                variants={fadeUp}
+                className="font-serif text-3xl font-semibold text-navy"
+              >
+                Coaching for every stage of leadership
+              </motion.h2>
+              <motion.div
+                variants={fadeUp}
+                className="mt-5 space-y-4 text-soft-gray leading-relaxed"
+              >
+                <p>
+                  I work with individuals across sectors who are committed to
+                  their potential and to the flourishing of their communities
+                  through their roles. Every role can benefit from intentional
+                  leadership development.
+                </p>
+                <p>
+                  I also believe coaching should be accessible. Subsidized
+                  options may be available for young and emerging leaders—
+                  connect with me on a discovery call to explore this.
+                </p>
+              </motion.div>
+              <motion.ul variants={fadeUp} className="mt-6 space-y-3">
+                {[
+                  "Emerging leaders & students",
+                  "Managers & team leads",
+                  "Senior executives & board members",
+                  "Professionals in transition",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-center gap-3 text-navy text-sm font-medium"
+                  >
+                    <span className="w-1.5 h-1.5 rounded-full bg-orange shrink-0" />
+                    {item}
+                  </li>
+                ))}
+              </motion.ul>
+            </motion.div>
+          </div>
+        </div>
+      </section> */}
+
+      {/* Who it's for */}
+      <section className="section-padding">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.6 }}
+              className="relative w-full max-w-md mx-auto lg:max-w-none"
+            >
+              {/* Fixed-height box so Next/Image fill always has space */}
+              <div className="relative w-full aspect-[4/5] min-h-[320px] rounded-2xl overflow-hidden shadow-xl bg-cream">
+                <Image
+                  src="/images/coach6.jpg"
+                  alt="Julie Després, Leadership & Performance Coach"
+                  fill
+                  className="object-cover object-top"
+                  sizes="(max-width: 768px) 100vw, 45vw"
+                />
+              </div>
             </motion.div>
 
             <motion.div
