@@ -47,7 +47,7 @@ export default function ContactPage() {
     if (!serviceId || !templateId || !publicKey) {
       setStatus("error");
       setErrorMsg(
-        "Form is not configured yet. Please email Julie@jfyfeconsulting.ca directly.",
+        "Form is not configured yet. Please email juliedespres5@gmail.com directly.",
       );
       return;
     }
@@ -70,7 +70,7 @@ export default function ContactPage() {
       console.error("EmailJS error:", err);
       setStatus("error");
       setErrorMsg(
-        "Something went wrong sending your message. Please try again or email Julie@jfyfeconsulting.ca.",
+        "Something went wrong sending your message. Please try again or email juliedespres5@gmail.com.",
       );
     }
   };
@@ -108,10 +108,10 @@ export default function ContactPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.15 }}
-            href="mailto:Julie@jfyfeconsulting.ca"
+            href="mailto:juliedespres5@gmail.com"
             className="inline-block mt-3 text-orange font-medium hover:underline"
           >
-            Julie@jfyfeconsulting.ca
+            juliedespres5@gmail.com
           </motion.a>
         </div>
       </section>

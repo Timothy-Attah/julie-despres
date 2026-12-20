@@ -22,14 +22,17 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <p className="font-serif font-semibold text-lg">Julie Després</p>
+                <p className="font-serif font-semibold text-lg">
+                  Julie Després
+                </p>
                 <p className="text-xs text-white/60 tracking-wide uppercase">
                   Leadership & Performance Coach
                 </p>
               </div>
             </div>
             <p className="text-sm text-white/70 leading-relaxed max-w-xs">
-              Partnering with leaders and emerging professionals who want to grow with clarity, purpose, and impact.
+              Partnering with leaders and emerging professionals who want to
+              grow with clarity, purpose, and impact.
             </p>
           </div>
 
@@ -65,10 +68,10 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-white/80">
               <li>
                 <a
-                  href="mailto:Julie@jfyfeconsulting.ca"
+                  href="mailto:juliedespres5@gmail.com"
                   className="hover:text-orange-light transition-colors"
                 >
-                  Julie@jfyfeconsulting.ca
+                  juliedespres5@gmail.com
                 </a>
               </li>
               <li>Vancouver, British Columbia, Canada</li>
@@ -80,7 +83,11 @@ export default function Footer() {
                   className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-orange transition-colors"
                   aria-label="LinkedIn"
                 >
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <svg
+                    className="w-5 h-5"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
                     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
                   </svg>
                 </a>
@@ -101,26 +108,35 @@ export default function Footer() {
             Acknowledgement
           </h3>
           <p className="text-sm text-white/65 leading-relaxed text-center max-w-3xl mx-auto">
-            As a settler of Scottish and English background, I humbly acknowledge
-            that my work spans many Territories, Lands and Treaty Areas, mainly
-            the unceded Traditional Territories of the Coast Salish Peoples. I
-            honour and respect the history, languages, ceremonies and cultures of
-            First Nations, Métis, and Inuit. I am grateful for the traditional
-            Knowledge Keepers and Elders who are with us today, those who have
-            gone before us, and youth who inspire us. I offer this statement as an
-            act of Reconciliation, as we move forward in action toward equity,
-            justice, and partnership together, to make right with all our
-            relations.
+            As a settler of Scottish and English background, I humbly
+            acknowledge that my work spans many Territories, Lands and Treaty
+            Areas, mainly the unceded Traditional Territories of the Coast
+            Salish Peoples. I honour and respect the history, languages,
+            ceremonies and cultures of First Nations, Métis, and Inuit. I am
+            grateful for the traditional Knowledge Keepers and Elders who are
+            with us today, those who have gone before us, and youth who inspire
+            us. I offer this statement as an act of Reconciliation, as we move
+            forward in action toward equity, justice, and partnership together,
+            to make right with all our relations.
           </p>
         </motion.div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/45">
-          <p>© {new Date().getFullYear()} Julie Després · Leadership & Performance Coach</p>
+          <p>
+            © {new Date().getFullYear()} Julie Després · Leadership &
+            Performance Coach
+          </p>
           <div className="flex gap-6">
-            <Link href="/about" className="hover:text-orange-light transition-colors">
+            <Link
+              href="/about"
+              className="hover:text-orange-light transition-colors"
+            >
               Generative AI Position
             </Link>
-            <Link href="/contact" className="hover:text-orange-light transition-colors">
+            <Link
+              href="/contact"
+              className="hover:text-orange-light transition-colors"
+            >
               Privacy
             </Link>
           </div>

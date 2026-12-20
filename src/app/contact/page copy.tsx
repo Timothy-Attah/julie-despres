@@ -75,10 +75,10 @@ export default function ContactPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.15 }}
-            href="mailto:Julie@jfyfeconsulting.ca"
+            href="mailto:juliedespres5@gmail.com"
             className="inline-block mt-3 text-orange font-medium hover:underline"
           >
-            Julie@jfyfeconsulting.ca
+            juliedespres5@gmail.com
           </motion.a>
         </div>
       </section>
@@ -143,9 +143,12 @@ export default function ContactPage() {
               animate={{ opacity: 1, scale: 1 }}
               className="rounded-2xl bg-cream border border-orange/20 p-8 text-center"
             >
-              <p className="font-medium text-navy">Thank you for reaching out.</p>
+              <p className="font-medium text-navy">
+                Thank you for reaching out.
+              </p>
               <p className="mt-2 text-sm text-soft-gray">
-                I&apos;ll be in touch soon. You can also book a discovery call above.
+                I&apos;ll be in touch soon. You can also book a discovery call
+                above.
               </p>
             </motion.div>
           ) : (
@@ -158,7 +161,10 @@ export default function ContactPage() {
             >
               <div className="grid sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-navy mb-1.5">
+                  <label
+                    htmlFor="name"
+                    className="block text-sm font-medium text-navy mb-1.5"
+                  >
                     Your Name
                   </label>
                   <input
@@ -166,13 +172,18 @@ export default function ContactPage() {
                     type="text"
                     required
                     value={formState.name}
-                    onChange={(e) => setFormState({ ...formState, name: e.target.value })}
+                    onChange={(e) =>
+                      setFormState({ ...formState, name: e.target.value })
+                    }
                     className="w-full px-4 py-3 rounded-xl border border-black/10 bg-cream/30 focus:bg-white focus:border-orange focus:ring-2 focus:ring-orange/20 outline-none transition-all text-navy"
                     placeholder="Full name"
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-navy mb-1.5">
+                  <label
+                    htmlFor="email"
+                    className="block text-sm font-medium text-navy mb-1.5"
+                  >
                     Your Email
                   </label>
                   <input
@@ -180,14 +191,19 @@ export default function ContactPage() {
                     type="email"
                     required
                     value={formState.email}
-                    onChange={(e) => setFormState({ ...formState, email: e.target.value })}
+                    onChange={(e) =>
+                      setFormState({ ...formState, email: e.target.value })
+                    }
                     className="w-full px-4 py-3 rounded-xl border border-black/10 bg-cream/30 focus:bg-white focus:border-orange focus:ring-2 focus:ring-orange/20 outline-none transition-all text-navy"
                     placeholder="you@example.com"
                   />
                 </div>
               </div>
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-navy mb-1.5">
+                <label
+                  htmlFor="message"
+                  className="block text-sm font-medium text-navy mb-1.5"
+                >
                   Your Message
                 </label>
                 <textarea
@@ -195,7 +211,9 @@ export default function ContactPage() {
                   required
                   rows={5}
                   value={formState.message}
-                  onChange={(e) => setFormState({ ...formState, message: e.target.value })}
+                  onChange={(e) =>
+                    setFormState({ ...formState, message: e.target.value })
+                  }
                   className="w-full px-4 py-3 rounded-xl border border-black/10 bg-cream/30 focus:bg-white focus:border-orange focus:ring-2 focus:ring-orange/20 outline-none transition-all text-navy resize-y min-h-[120px]"
                   placeholder="How can I support you?"
                 />
@@ -205,8 +223,18 @@ export default function ContactPage() {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-orange text-white font-medium shadow-lg shadow-orange/20 hover:bg-orange-dark hover:-translate-y-0.5 transition-all duration-300"
               >
                 Send Message
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                <svg
+                  className="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
                 </svg>
               </button>
             </motion.form>
