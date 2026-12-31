@@ -42,9 +42,11 @@ export default function HomePage() {
                 transition={{ duration: 0.6 }}
                 className="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] font-semibold text-navy leading-[1.15] tracking-tight text-balance"
               >
-                Lead with clarity.
+                Discover Your Potential.
                 <br />
-                <span className="text-orange">Grow with purpose.</span>
+                <span className="text-orange">
+                  Unlock the Power Within You.
+                </span>
               </motion.h1>
 
               <motion.p
@@ -52,9 +54,11 @@ export default function HomePage() {
                 transition={{ duration: 0.6 }}
                 className="mt-6 text-lg text-soft-gray leading-relaxed max-w-lg"
               >
-                I partner with leaders, managers, and emerging professionals who
-                want to develop their capacity, navigate complexity with
-                confidence, and contribute to communities that thrive.
+                Welcome to a journey of self-discovery, growth, and
+                transformation. We believe that within every individual lies
+                incredible potential waiting to be unlocked. Sometimes, all it
+                takes is the right questions, encouragement, and support to
+                discover what is truly possible.
               </motion.p>
 
               <motion.div
@@ -67,8 +71,18 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-orange text-white font-medium shadow-lg shadow-orange/30 hover:bg-orange-dark hover:-translate-y-0.5 transition-all duration-300"
                 >
                   Book a Free Discovery Call
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    />
                   </svg>
                 </Link>
                 <Link
@@ -227,8 +241,18 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 text-orange font-medium hover:gap-3 transition-all"
                 >
                   Learn more about my story
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  <svg
+                    className="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    />
                   </svg>
                 </Link>
               </motion.div>
@@ -268,8 +292,18 @@ export default function HomePage() {
               className="card-3d group rounded-2xl border border-black/5 bg-cream/50 p-8 hover:bg-white hover:border-orange/20"
             >
               <div className="w-12 h-12 rounded-xl bg-orange/10 flex items-center justify-center text-orange mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.75}
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
                 </svg>
               </div>
               <h3 className="font-serif text-xl font-semibold text-navy mb-2">
@@ -285,8 +319,18 @@ export default function HomePage() {
                 className="text-sm font-medium text-navy group-hover:text-orange transition-colors inline-flex items-center gap-1.5"
               >
                 Book free call
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                <svg
+                  className="w-3.5 h-3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
                 </svg>
               </Link>
             </motion.div>
@@ -299,8 +343,18 @@ export default function HomePage() {
               className="card-3d group rounded-2xl border border-black/5 bg-cream/50 p-8 hover:bg-white hover:border-orange/20"
             >
               <div className="w-12 h-12 rounded-xl bg-navy/10 flex items-center justify-center text-navy mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={1.75}
+                    d="M13 10V3L4 14h7v7l9-11h-7z"
+                  />
                 </svg>
               </div>
               <h3 className="font-serif text-xl font-semibold text-navy mb-2">
@@ -316,15 +370,24 @@ export default function HomePage() {
                 className="text-sm font-medium text-navy group-hover:text-orange transition-colors inline-flex items-center gap-1.5"
               >
                 Learn more
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                <svg
+                  className="w-3.5 h-3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
                 </svg>
               </Link>
             </motion.div>
           </div>
         </div>
       </section>
-
 
       {/* Brand mark */}
       <section className="py-12 bg-white border-y border-black/5">
