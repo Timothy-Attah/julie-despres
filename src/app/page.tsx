@@ -217,23 +217,26 @@ export default function HomePage() {
                 variants={fadeUp}
                 className="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight"
               >
-                Coaching that meets you where you are—and moves you forward.
+                A space for self-discovery, personal growth, and meaningful
+                change.
               </motion.h2>
               <motion.div
                 variants={fadeUp}
                 className="mt-6 space-y-4 text-soft-gray leading-relaxed"
               >
                 <p>
-                  I bring over two decades of experience across non-profit and
-                  health care settings, including a decade focused on complex
-                  operational initiatives. That background informs a coaching
-                  practice that is grounded, practical, and deeply human.
+                  With 25 years of experience in Human Resources, career
+                  development, and recruitment, I bring a broad understanding of
+                  people, professions, and career paths across all levels and
+                  industries. From emerging talent, internships, and skilled
+                  trades to technical professionals, managers, and senior
+                  leaders, my approach is inclusive, practical, and deeply
+                  human. I work collaboratively with individuals from all walks of life
+                  to help them recognize their strengths, explore opportunities,
+                  build confidence, and shape a career path aligned with their
+                  aspirations.
                 </p>
-                <p>
-                  My approach is collaborative and people-centred. Together we
-                  clarify where you are, define where you want to go, and build
-                  a path that strengthens your leadership and resilience.
-                </p>
+                
               </motion.div>
               <motion.div variants={fadeUp} className="mt-8">
                 <Link
@@ -274,12 +277,11 @@ export default function HomePage() {
               The Work
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-navy">
-              Leadership coaching for real life
+              Coaching for people, careers, and possibilities.
             </h2>
             <p className="mt-4 text-soft-gray leading-relaxed">
-              Structured, relational conversations that help you see clearly,
-              choose intentionally, and lead in ways that serve both you and
-              your community.
+              Coaching that honours where you are and opens possibilities for
+              where you can go.
             </p>
           </motion.div>
 
@@ -360,7 +362,7 @@ export default function HomePage() {
               <h3 className="font-serif text-xl font-semibold text-navy mb-2">
                 Coaching Session · 60 min
               </h3>
-              <p className="text-sm text-orange font-medium mb-4">$150</p>
+              <p className="text-sm text-orange font-medium mb-4">120$</p>
               <p className="text-soft-gray text-sm leading-relaxed mb-6">
                 Deep, structured coaching for existing clients. We work on
                 presence, decisions, leadership edges, and the path ahead.

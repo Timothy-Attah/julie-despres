@@ -31,8 +31,9 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-white/70 leading-relaxed max-w-xs">
-              Partnering with leaders and emerging professionals who want to
-              grow with clarity, purpose, and impact.
+              Partnering with individuals at every stage of their career to
+              discover their strengths, build confidence, and move forward with
+              purpose.
             </p>
           </div>
 
@@ -74,10 +75,10 @@ export default function Footer() {
                   juliedespres5@gmail.com
                 </a>
               </li>
-              <li>Vancouver, British Columbia, Canada</li>
+              <li>Ottawa, Ontario – Brossard, Québec</li>
               <li className="pt-1">
                 <a
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/in/julied2"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-orange transition-colors"
@@ -105,19 +106,21 @@ export default function Footer() {
           className="border-t border-white/10 pt-10"
         >
           <h3 className="text-center text-sm font-semibold uppercase tracking-wider text-white/50 mb-4">
-            Acknowledgement
+            Acknowledgement & Respect
           </h3>
           <p className="text-sm text-white/65 leading-relaxed text-center max-w-3xl mx-auto">
-            As a settler of Scottish and English background, I humbly
-            acknowledge that my work spans many Territories, Lands and Treaty
-            Areas, mainly the unceded Traditional Territories of the Coast
-            Salish Peoples. I honour and respect the history, languages,
-            ceremonies and cultures of First Nations, Métis, and Inuit. I am
-            grateful for the traditional Knowledge Keepers and Elders who are
-            with us today, those who have gone before us, and youth who inspire
-            us. I offer this statement as an act of Reconciliation, as we move
-            forward in action toward equity, justice, and partnership together,
-            to make right with all our relations.
+            As a settler of French and English ancestry, I respectfully
+            acknowledge the First Nations, Inuit, and Métis peoples as the
+            original stewards of the lands on which we live and work. I honour
+            their histories, cultures, languages, traditions, Elders, and
+            Knowledge Keepers, past, present, and future.
+          </p>
+          <p className="text-sm text-white/65 leading-relaxed text-center max-w-3xl mx-auto">
+            I also recognize and celebrate the diversity of cultures,
+            identities, and lived experiences across the world. I believe that
+            through openness, listening, mutual respect, and understanding, we
+            can build meaningful connections and create a more inclusive world
+            where everyone feels valued, respected, and empowered.
           </p>
         </motion.div>
 
