@@ -48,7 +48,7 @@ export default function HomePage() {
               </motion.div>
               <motion.div variants={fadeUp} transition={{ duration: 0.5 }} className="mt-10 flex items-center gap-6 text-sm text-soft-gray">
                 <div className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-orange" />{t("years")}</div>
-                <div className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-orange" />{t("creds")}</div>
+                {/* <div className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-orange" />{t("creds")}</div> */}
               </motion.div>
             </motion.div>
 
