@@ -56,19 +56,31 @@
     "expectTitle": "What you can expect",
     "expectSubtitle": "Coaching is partnership. We look at your present, define a meaningful future, and co-create a clear path forward.",
     "outcomes": [
-      { "title": "Gain Clarity", "body": "Discover what matters most, identify your priorities, and gain a clearer vision of where you want to go." },
-      { "title": "Build Awareness", "body": "Deepen your understanding of yourself, recognize your strengths and patterns, and uncover new perspectives and possibilities." },
-      { "title": "Embrace Growth", "body": "Challenge yourself, step beyond your comfort zone, and develop the confidence and tools to reach your potential." },
-      { "title": "Create Impact", "body": "Turn insight into intentional action and bring positive, meaningful change to your life, your work, and the people around you." }
+      {
+        "title": "Gain Clarity",
+        "body": "Discover what matters most, identify your priorities, and gain a clearer vision of where you want to go."
+      },
+      {
+        "title": "Build Awareness",
+        "body": "Deepen your understanding of yourself, recognize your strengths and patterns, and uncover new perspectives and possibilities."
+      },
+      {
+        "title": "Embrace Growth",
+        "body": "Challenge yourself, step beyond your comfort zone, and develop the confidence and tools to reach your potential."
+      },
+      {
+        "title": "Create Impact",
+        "body": "Turn insight into intentional action and bring positive, meaningful change to your life, your work, and the people around you."
+      }
     ],
     "stagesTitle": "Coaching for people, careers, and possibilities.",
     "stagesP1": "From emerging talent, internships, and skilled trades to technical professionals, managers, and senior leaders, my approach is inclusive, practical, and deeply human. I work collaboratively with individuals from all walks of life to help them recognize their strengths, explore opportunities, build confidence, and shape a career path aligned with their aspirations.",
-    "stagesP2": "I also believe coaching should be accessible. Subsidized options may be available for young and emerging leaders— connect with me on a discovery call to explore this.",
+    "stagesP2": "I also believe coaching should be accessible. Subsidized options may be available for young and emerging leaders—connect with me on a discovery call to explore this.",
     "audiences": [
       "Emerging talent",
-      "Senior Leaders",
-      "Professionnals",
-      "Technical & Skilled trades",
+      "Senior leaders",
+      "Professionals",
+      "Technical & skilled trades",
       "Individuals from all walks of life"
     ],
     "readyTitle": "Ready to partner on your next chapter?",
@@ -87,10 +99,22 @@
     "valuesTitle": "What guides my coaching practice",
     "valuesSubtitle": "These values shape how I connect with clients, approach conversations, and create a space for meaningful growth and discovery.",
     "values": [
-      { "title": "Awareness", "desc": "Creating space for reflection, understanding, and new perspectives" },
-      { "title": "Curiosity", "desc": "Asking thoughtful questions and remaining open to possibilities" },
-      { "title": "Creativity", "desc": "Exploring new ways of thinking, discovering potential, and finding possibilities for change." },
-      { "title": "Humility", "desc": "Listening without judgment, respecting each person's journey, and recognizing that growth is a shared process." }
+      {
+        "title": "Awareness",
+        "desc": "Creating space for reflection, understanding, and new perspectives"
+      },
+      {
+        "title": "Curiosity",
+        "desc": "Asking thoughtful questions and remaining open to possibilities"
+      },
+      {
+        "title": "Creativity",
+        "desc": "Exploring new ways of thinking, discovering potential, and finding possibilities for change."
+      },
+      {
+        "title": "Humility",
+        "desc": "Listening without judgment, respecting each person's journey, and recognizing that growth is a shared process."
+      }
     ],
     "expTitle": "Experience & Professional Development",
     "expBody": "My coaching practice is shaped by more than 20 years of experience in Human Resources, recruitment, career development, and industry knowledge, combined with an understanding of market trends and professional growth. Supported by university studies and coaching certification through Coach Academy, I bring practical experience, continued learning, and a human-centred perspective to every coaching partnership.",
@@ -113,7 +137,7 @@
     "discoveryMeta": "30 min · Free",
     "discoveryDesc": "Our opportunity to discuss what working together can look like. Bring any questions about process, style, and fit.",
     "sessionTitle": "Coaching Session",
-    "sessionMeta": "60 min · $150",
+    "sessionMeta": "60 min · $120",
     "sessionDesc": "For existing clients who have completed a discovery call. Deep, structured coaching focused on your leadership and goals.",
     "formTitle": "Or send a message",
     "formSubtitle": "I typically respond within 1–2 business days.",

@@ -25,7 +25,7 @@
     "years": "Plus de 20 ans d’expérience",
     "creds": "PMP · CHE · MBA",
     "badgeRole": "Coach en leadership et performance",
-    "values": ["Clarté", "Croissance", "Présence", "Impact"],
+    "values": ["Clarté", "Croissance", "Conscience", "Curiosité"],
     "aboutEyebrow": "À propos de Julie",
     "aboutTitle": "Un espace pour la découverte de soi, la croissance personnelle et un changement significatif.",
     "aboutBody": "Forte de 25 ans d’expérience en ressources humaines, en développement de carrière et en recrutement, j’apporte une compréhension large des personnes, des métiers et des parcours, à tous les niveaux et dans tous les secteurs. Des talents émergents, stages et métiers spécialisés aux professionnels techniques, gestionnaires et cadres supérieurs, mon approche est inclusive, concrète et profondément humaine. J’accompagne des personnes de tous horizons pour reconnaître leurs forces, explorer des possibilités, renforcer leur confiance et bâtir un parcours aligné sur leurs aspirations.",
@@ -46,29 +46,42 @@
   },
   "coaching": {
     "eyebrow": "Coaching en leadership",
-    "title": "Un espace structuré pour devenir le leader que vous souhaitez être",
+    "title": "Votre espace pour grandir, découvrir votre potentiel de leadership et devenir la personne authentique à laquelle vous aspirez",
     "price": "Séances de 60 minutes · 120 $",
-    "p1": "Nos vies personnelle et professionnelle s’influencent mutuellement. Le coaching offre un cadre conversationnel ciblé pour explorer où vous en êtes, où vous voulez aller, et comment y parvenir — avec intention.",
-    "p2": "Que vous soyez étudiant, bénévole, gestionnaire ou cadre supérieur, le coaching est une pratique transformatrice qui peut renforcer vos capacités de leadership et approfondir votre impact.",
+    "p1": "Nos vies personnelle et professionnelle sont profondément liées : chacune influence la façon dont nous nous présentons, prenons des décisions et naviguons dans le monde. Le coaching offre un espace ciblé et bienveillant pour explorer où vous en êtes, où vous voulez aller, et comment avancer avec plus de clarté, de confiance et d’intention.",
+    "p2": "Que vous traversiez un nouveau chapitre de vie, exploriez votre parcours professionnel, preniez de l’ampleur dans un nouveau rôle ou cherchiez à approfondir votre impact comme leader, le coaching est une occasion d’investir en vous et de libérer votre potentiel. Grâce à la réflexion, à des conversations significatives et à des actions intentionnelles, vous pouvez grandir sur les plans personnel et professionnel, renforcer vos capacités de leadership et créer une vie plus sensée et épanouissante.",
     "cta": "Réserver un appel découverte gratuit",
     "badgeTitle": "Partenaires de votre croissance",
     "badgeSub": "Clarté · Présence · Impact",
     "expectTitle": "Ce à quoi vous pouvez vous attendre",
     "expectSubtitle": "Le coaching est un partenariat. Nous regardons votre présent, définissons un avenir significatif et co-créons un chemin clair.",
     "outcomes": [
-      { "title": "Direction claire", "body": "Nommez ce qui compte maintenant et concevez un parcours adapté à votre vie et à votre leadership." },
-      { "title": "Présence plus forte", "body": "Menez les conversations et les décisions avec plus de confiance et moins de bruit." },
-      { "title": "Croissance durable", "body": "Développez des habitudes et une capacité qui durent au-delà d’un seul objectif ou d’un seul rôle." },
-      { "title": "Impact communautaire", "body": "Reliez votre développement à la santé et à l’épanouissement des personnes que vous servez." }
+      {
+        "title": "Gagner en clarté",
+        "body": "Découvrez ce qui compte le plus, identifiez vos priorités et obtenez une vision plus claire de là où vous voulez aller."
+      },
+      {
+        "title": "Développer la conscience",
+        "body": "Approfondissez votre compréhension de vous-même, reconnaissez vos forces et vos schémas, et découvrez de nouvelles perspectives et possibilités."
+      },
+      {
+        "title": "Embrasser la croissance",
+        "body": "Sortez de votre zone de confort, relevez des défis et développez la confiance et les outils pour atteindre votre potentiel."
+      },
+      {
+        "title": "Créer de l’impact",
+        "body": "Transformez les prises de conscience en actions intentionnelles et apportez un changement positif et significatif à votre vie, à votre travail et aux personnes autour de vous."
+      }
     ],
-    "stagesTitle": "Un coaching pour chaque étape du leadership",
-    "stagesP1": "J’accompagne des personnes de tous les secteurs engagées dans leur potentiel et dans l’épanouissement de leurs communautés à travers leurs rôles. Chaque rôle peut bénéficier d’un développement intentionnel du leadership.",
+    "stagesTitle": "Un coaching pour les personnes, les carrières et les possibilités.",
+    "stagesP1": "Des talents émergents, stages et métiers spécialisés aux professionnels techniques, gestionnaires et cadres supérieurs, mon approche est inclusive, concrète et profondément humaine. J’accompagne des personnes de tous horizons pour reconnaître leurs forces, explorer des possibilités, renforcer leur confiance et bâtir un parcours aligné sur leurs aspirations.",
     "stagesP2": "Je crois aussi que le coaching doit être accessible. Des options subventionnées peuvent être disponibles pour les jeunes leaders et les leaders émergents — communiquez avec moi lors d’un appel découverte pour en parler.",
     "audiences": [
-      "Leaders émergents et étudiants",
-      "Gestionnaires et chefs d’équipe",
-      "Cadres supérieurs et membres de conseils",
-      "Professionnels en transition"
+      "Talents émergents",
+      "Cadres et leaders seniors",
+      "Professionnels",
+      "Métiers techniques et spécialisés",
+      "Personnes de tous horizons"
     ],
     "readyTitle": "Prêt·e à collaborer pour le prochain chapitre?",
     "readyBody": "Commencez par un appel découverte gratuit de 30 minutes. Nous explorerons l’adéquation, le processus et ce que collaborer ensemble pourrait ressembler.",
@@ -86,10 +99,22 @@
     "valuesTitle": "Ce qui guide ma pratique de coaching",
     "valuesSubtitle": "Ces valeurs façonnent la façon dont je me relie aux clients, aborde les conversations et crée un espace de croissance et de découverte.",
     "values": [
-      { "title": "Conscience", "desc": "Créer de l’espace pour la réflexion, la compréhension et de nouvelles perspectives" },
-      { "title": "Curiosité", "desc": "Poser des questions réfléchies et rester ouvert aux possibilités" },
-      { "title": "Créativité", "desc": "Explorer de nouvelles façons de penser, découvrir le potentiel et trouver des possibilités de changement." },
-      { "title": "Humilité", "desc": "Écouter sans jugement, respecter le parcours de chacun et reconnaître que la croissance est un processus partagé." }
+      {
+        "title": "Conscience",
+        "desc": "Créer de l’espace pour la réflexion, la compréhension et de nouvelles perspectives"
+      },
+      {
+        "title": "Curiosité",
+        "desc": "Poser des questions réfléchies et rester ouvert aux possibilités"
+      },
+      {
+        "title": "Créativité",
+        "desc": "Explorer de nouvelles façons de penser, découvrir le potentiel et trouver des possibilités de changement."
+      },
+      {
+        "title": "Humilité",
+        "desc": "Écouter sans jugement, respecter le parcours de chacun et reconnaître que la croissance est un processus partagé."
+      }
     ],
     "expTitle": "Expérience et développement professionnel",
     "expBody": "Ma pratique de coaching s’appuie sur plus de 20 ans d’expérience en ressources humaines, recrutement, développement de carrière et connaissance des industries, ainsi que sur une compréhension des tendances du marché et de la croissance professionnelle. Soutenue par des études universitaires et une certification en coaching via Coach Academy, j’apporte une expérience concrète, un apprentissage continu et une perspective centrée sur l’humain à chaque partenariat de coaching.",
@@ -112,7 +137,7 @@
     "discoveryMeta": "30 min · Gratuit",
     "discoveryDesc": "Notre occasion de discuter de ce que collaborer ensemble pourrait signifier. Apportez vos questions sur le processus, le style et l’adéquation.",
     "sessionTitle": "Séance de coaching",
-    "sessionMeta": "60 min · 150 $",
+    "sessionMeta": "60 min · 120 $",
     "sessionDesc": "Pour les clients existants ayant déjà eu un appel découverte. Un coaching structuré axé sur votre leadership et vos objectifs.",
     "formTitle": "Ou envoyez un message",
     "formSubtitle": "Je réponds habituellement en 1 à 2 jours ouvrables.",
