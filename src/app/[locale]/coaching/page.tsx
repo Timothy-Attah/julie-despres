@@ -21,7 +21,7 @@ export default function CoachingPage() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div variants={stagger} initial="hidden" animate="visible">
               <motion.p variants={fadeUp} className="text-sm font-medium text-orange uppercase tracking-wider mb-3">{t("eyebrow")}</motion.p>
-              <motion.h1 variants={fadeUp} className="font-serif text-4xl sm:text-5xl font-semibold text-navy leading-tight">{t("title")}</motion.h1>
+              <motion.h1 variants={fadeUp} className="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight">{t("title")}</motion.h1>
               <motion.p variants={fadeUp} className="mt-4 text-lg text-orange font-medium">{t("price")}</motion.p>
               <motion.div variants={fadeUp} className="mt-6 space-y-4 text-soft-gray leading-relaxed">
                 <p>{t("p1")}</p>
@@ -39,20 +39,20 @@ export default function CoachingPage() {
                 <Image src="/images/coach5.jpg" alt="Julie Després" fill className="object-cover object-top" sizes="(max-width: 768px) 100vw, 45vw" priority />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy/25 via-transparent to-transparent" />
               </div>
-              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 0.5 }} className="absolute -bottom-5 left-4 right-4 sm:left-6 sm:right-auto glass-strong rounded-2xl px-5 py-4 shadow-xl max-w-xs">
+              {/* <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 0.5 }} className="absolute -bottom-5 left-4 right-4 sm:left-6 sm:right-auto glass-strong rounded-2xl px-5 py-4 shadow-xl max-w-xs">
                 <p className="font-serif text-navy font-semibold text-sm">{t("badgeTitle")}</p>
                 <p className="text-xs text-soft-gray mt-0.5">{t("badgeSub")}</p>
-              </motion.div>
+              </motion.div> */}
             </motion.div>
           </div>
         </div>
       </section>
 
-      <section className="relative w-full overflow-hidden">
+      {/* <section className="relative w-full overflow-hidden">
         <div className="relative w-full aspect-[4/1] min-h-[160px] sm:min-h-[200px] md:min-h-[240px]">
           <Image src="/images/banner-coaching.jpg" alt="" fill className="object-cover object-center" sizes="100vw" priority />
         </div>
-      </section>
+      </section> */}
 
       <section className="section-padding bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -84,7 +84,7 @@ export default function CoachingPage() {
               <motion.h2 variants={fadeUp} className="font-serif text-3xl font-semibold text-navy">{t("stagesTitle")}</motion.h2>
               <motion.div variants={fadeUp} className="mt-5 space-y-4 text-soft-gray leading-relaxed">
                 <p>{t("stagesP1")}</p>
-                <p>{t("stagesP2")}</p>
+                {/* <p>{t("stagesP2")}</p> */}
               </motion.div>
               <motion.ul variants={fadeUp} className="mt-6 space-y-3">
                 {audiences.map((item) => (
